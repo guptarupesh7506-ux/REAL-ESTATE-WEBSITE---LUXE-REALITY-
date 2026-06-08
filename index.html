@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curating Extraordinary Living Spaces | Luxe Realty</title>
+    <meta name="description" content="Gain exclusive access to the market's most coveted luxury estates, penthouses, and architectural masterpieces.">
+    
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Curating Extraordinary Living Spaces | Luxe Realty">
+    <meta property="og:description" content="Gain exclusive access to the market's most coveted luxury estates, penthouses, and architectural masterpieces.">
+    <meta property="og:image" content="images/hero_bg.png">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Curating Extraordinary Living Spaces | Luxe Realty">
+    <meta name="twitter:description" content="Gain exclusive access to the market's most coveted luxury estates, penthouses, and architectural masterpieces.">
+    <meta name="twitter:image" content="images/hero_bg.png">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateAgent",
+      "name": "Luxe Realty",
+      "image": "images/hero_bg.png",
+      "description": "Gain exclusive access to the market's most coveted luxury estates, penthouses, and architectural masterpieces.",
+      "telephone": "+13105550198",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "One World Trade Center, Level 45",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "postalCode": "10007",
+        "addressCountry": "US"
+      },
+      "priceRange": "$$$$"
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">LUXE REALTY</div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+            <nav class="main-nav" id="mainNav">
+                <a href="#properties">Portfolio</a>
+                <a href="#search">Search</a>
+                <a href="#about">Why Us</a>
+                <a href="#stories">Testimonials</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact" class="btn btn-primary btn-sm">Schedule Viewing</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg" style="background-image: url('images/hero_bg.png');"></div>
+            <div class="hero-overlay"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Exceptional Properties For Extraordinary Lives.</h1>
+                    <p class="hero-subtitle">Gain exclusive access to the market's most coveted luxury estates, penthouses, and architectural masterpieces. Discretion, expertise, and unparalleled service.</p>
+                    
+                    <div class="hero-ctas">
+                        <a href="#contact" class="btn btn-primary">Schedule a Private Viewing</a>
+                        <a href="#properties" class="btn btn-light">Explore the Portfolio</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 1.5 TRUST BAR -->
+        <section class="trust-bar">
+            <div class="container">
+                <div class="trust-bar-grid">
+                    <div class="trust-bar-item">
+                        <h4 class="counter-number" data-target="500">0</h4>
+                        <p>Properties Sold</p>
+                    </div>
+                    <div class="trust-bar-item">
+                        <h4><span class="counter-number" data-target="15">0</span>+</h4>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="trust-bar-item">
+                        <h4>$<span class="counter-number" data-target="500">0</span>M+</h4>
+                        <p>Transactions Closed</p>
+                    </div>
+                    <div class="trust-bar-item">
+                        <h4><span class="counter-number" data-target="98">0</span>%</h4>
+                        <p>Client Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 1.75 FEATURED SHOWCASE (WOW MOMENT) -->
+        <section class="showcase-section" id="showcase">
+            <img src="images/showcase.png" alt="The Skyline Penthouse" class="showcase-img" loading="lazy" decoding="async">
+            <div class="showcase-content">
+                <h2 class="showcase-title">The Skyline Penthouse</h2>
+                <div class="showcase-price">$18.5M</div>
+                <div style="display: flex; gap: 2rem; margin-bottom: 2rem; border-top: 1px solid var(--color-border); padding-top: 2rem;">
+                    <div>
+                        <strong style="display: block; font-size: 1.5rem;">4</strong>
+                        <span style="font-size: 0.875rem; color: var(--color-text-muted); text-transform: uppercase;">Bedrooms</span>
+                    </div>
+                    <div>
+                        <strong style="display: block; font-size: 1.5rem;">Private</strong>
+                        <span style="font-size: 0.875rem; color: var(--color-text-muted); text-transform: uppercase;">Terrace</span>
+                    </div>
+                    <div>
+                        <strong style="display: block; font-size: 1.5rem;">Skyline</strong>
+                        <span style="font-size: 0.875rem; color: var(--color-text-muted); text-transform: uppercase;">Views</span>
+                    </div>
+                </div>
+                <a href="#contact" class="btn btn-primary">Schedule a Private Viewing</a>
+            </div>
+        </section>
+
+        <!-- 3. PROPERTY SEARCH EXPERIENCE -->
+        <section id="search" class="search-section" style="background-color: var(--color-soft-beige);">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Find Your Sanctuary</h2>
+                    <p class="section-subtitle">Discreetly curate your property selection based on your exact lifestyle requirements.</p>
+                </div>
+                
+                <form class="search-form" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; background: #fff; padding: 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                    <div class="form-group">
+                        <label class="form-label">Location</label>
+                        <select class="form-control">
+                            <option>Preferred Locale (e.g., Beverly Hills, The Hamptons)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Property Type</label>
+                        <select class="form-control">
+                            <option>Estate</option>
+                            <option>Penthouse</option>
+                            <option>Sea-facing</option>
+                            <option>Villa</option>
+                            <option>Heritage</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Budget Range</label>
+                        <select class="form-control">
+                            <option>Starting from $10M...</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Lifestyle Requirement</label>
+                        <select class="form-control">
+                            <option>Waterfront</option>
+                            <option>Golf Course</option>
+                            <option>Smart Home</option>
+                            <option>Private Helipad</option>
+                        </select>
+                    </div>
+                    <div class="form-group" style="display: flex; align-items: flex-end;">
+                        <button type="button" class="btn btn-primary" style="width: 100%;">Curate My Selection</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- 2. FEATURED PROPERTIES -->
+        <section id="properties" class="properties-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Exclusive Portfolio</h2>
+                    <p class="section-subtitle">A curated selection of the most coveted real estate assets currently available.</p>
+                </div>
+
+                <div class="properties-grid">
+                    <!-- Property 1 -->
+                    <div class="property-card">
+                        <div class="property-img-wrapper">
+                            <img src="images/property_1.png" alt="The Elysian Penthouse" loading="lazy" decoding="async">
+                            <div class="property-price">$45M</div>
+                        </div>
+                        <div class="property-content">
+                            <div class="property-location">Beverly Hills, California</div>
+                            <h3 class="property-title">The Elysian Penthouse</h3>
+                            <div class="property-features">
+                                <span class="property-feature">5 Beds</span>
+                                <span class="property-feature">6 Baths</span>
+                                <span class="property-feature">7,500 sq.ft.</span>
+                            </div>
+                            <p style="margin-bottom: 1.5rem; color: var(--color-text-muted); font-size: 0.875rem;">A sky-high sanctuary boasting uninterrupted 360-degree views of the Arabian Sea. Features a private infinity pool, Italian marble finishes, and an exclusive biometric elevator dropping right into your grand foyer.</p>
+                            <div class="property-footer">
+                                <a href="#contact" class="btn-link">Inquire Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 2 -->
+                    <div class="property-card">
+                        <div class="property-img-wrapper">
+                            <img src="images/property_2.png" alt="Villa Serenity" loading="lazy" decoding="async">
+                            <div class="property-price">$120M</div>
+                        </div>
+                        <div class="property-content">
+                            <div class="property-location">The Hamptons, New York</div>
+                            <h3 class="property-title">Villa Serenity</h3>
+                            <div class="property-features">
+                                <span class="property-feature">7 Beds</span>
+                                <span class="property-feature">8 Baths</span>
+                                <span class="property-feature">15,000 sq.ft. (1-acre lot)</span>
+                            </div>
+                            <p style="margin-bottom: 1.5rem; color: var(--color-text-muted); font-size: 0.875rem;">An architectural triumph surrounded by manicured heritage gardens. Blends classical colonial elegance with ultra-modern smart-home automation. A rare legacy asset designed for generations.</p>
+                            <div class="property-footer">
+                                <a href="#contact" class="btn-link">Inquire Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 3 -->
+                    <div class="property-card">
+                        <div class="property-img-wrapper">
+                            <img src="images/property_3.png" alt="Azure Sky Mansion" loading="lazy" decoding="async">
+                            <div class="property-price">$25M</div>
+                        </div>
+                        <div class="property-content">
+                            <div class="property-location">Aspen, Colorado</div>
+                            <h3 class="property-title">Azure Sky Mansion</h3>
+                            <div class="property-features">
+                                <span class="property-feature">6 Beds</span>
+                                <span class="property-feature">7 Baths</span>
+                                <span class="property-feature">10,000 sq.ft.</span>
+                            </div>
+                            <p style="margin-bottom: 1.5rem; color: var(--color-text-muted); font-size: 0.875rem;">A contemporary masterpiece designed for seamless indoor-outdoor living. Equipped with a state-of-the-art home theater, temperature-controlled wine cellar, and a serene Zen courtyard.</p>
+                            <div class="property-footer">
+                                <a href="#contact" class="btn-link">Inquire Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 4 -->
+                    <div class="property-card">
+                        <div class="property-img-wrapper">
+                            <img src="images/property_4.png" alt="Natura Eco-Mansion" loading="lazy" decoding="async">
+                            <div class="property-price">$14M</div>
+                        </div>
+                        <div class="property-content">
+                            <div class="property-location">Uluwatu, Bali</div>
+                            <h3 class="property-title">Natura Eco-Mansion</h3>
+                            <div class="property-features">
+                                <span class="property-feature">5 Beds</span>
+                                <span class="property-feature">5.5 Baths</span>
+                                <span class="property-feature">8,200 sq.ft.</span>
+                            </div>
+                            <p style="margin-bottom: 1.5rem; color: var(--color-text-muted); font-size: 0.875rem;">A futuristic eco-sanctuary nestled in a lush tropical jungle. Featuring seamless glass walls, an award-winning infinity pool, and a fully sustainable luxury footprint.</p>
+                            <div class="property-footer">
+                                <a href="#contact" class="btn-link">Inquire Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. LIFESTYLE SHOWCASE -->
+        <section id="lifestyle" class="lifestyle-section" style="display: flex; align-items: center; gap: 4rem;">
+            <div style="flex: 1; height: 600px;">
+                <img src="images/lifestyle.png" alt="Luxury Lifestyle" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" decoding="async">
+            </div>
+            <div style="flex: 1; padding: 0 4rem 0 0;">
+                <h2 class="section-title">Beyond Square Footage: We Sell an Unrivaled Way of Life.</h2>
+                <p style="font-size: 1.125rem; margin-bottom: 1.5rem; color: var(--color-text-muted);">Enjoy morning coffee with panoramic city views. Host unforgettable evenings in private outdoor spaces crafted by globally renowned landscape architects. From the acoustic perfection of your private theater to the serenity of your spa-like retreat—every detail matters.</p>
+                <p style="font-size: 1.125rem; margin-bottom: 2.5rem; color: var(--color-text-muted);">We don't just find you a house. We curate communities of like-minded visionaries, offering access to elite clubhouses, private marinas, and bespoke concierge services. This is living, elevated.</p>
+                <a href="#contact" class="btn btn-secondary">Inquire About Our Lifestyle Properties</a>
+            </div>
+        </section>
+
+        <!-- 6. CLIENT SUCCESS STORIES -->
+        <section id="stories" class="stories-section" style="background-color: var(--color-soft-beige);">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Trust Built on Discretion</h2>
+                    <p class="section-subtitle">Hear from our esteemed clientele who demand nothing but the absolute best.</p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Upgrading to a larger estate was a daunting thought, but the team made it seamless. They understood our need for absolute privacy, proximity to elite international schools, and a home that felt like a sanctuary. We found a masterpiece that our children will grow up in, and we couldn't be happier."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>The Singhania Family</h4>
+                                <p>The Family Upgrade</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"In luxury real estate, ROI isn't just financial—it's about acquiring irreplaceable assets. Their access to pre-market and off-market heritage properties gave my portfolio an edge no other brokerage could provide. True visionaries in wealth preservation."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Vikram R.</h4>
+                                <p>Private Equity Partner</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"I was looking for a very specific architectural style—something minimalist yet grand. They didn't waste my time with endless showings. Every single property they curated was a serious contender. The negotiation was handled with absolute finesse and discretion."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Aarti M.</h4>
+                                <p>Tech Entrepreneur</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. AGENT PROFILE -->
+        <section id="agent" class="agent-section">
+            <div class="container" style="display: flex; gap: 4rem; align-items: center;">
+                <div style="flex: 1;">
+                    <h2 class="section-title">The Visionary Behind the Transactions</h2>
+                    <h3 style="font-size: 1.5rem; color: var(--color-gold-accent); margin-bottom: 1.5rem;">Vikramaditya 'Vik' Singh – Principal Director of Luxury Sales</h3>
+                    <p style="margin-bottom: 1.5rem; color: var(--color-text-muted);">With over $850 Million in closed volume and a reputation as the most fiercely protective negotiator in the high-end market, Vik represents the pinnacle of luxury real estate advisory. Ranked among the <em>'Top 10 Elite Brokers of America'</em> by Luxury Property Digest for three consecutive years, Vik specializes in ultra-high-net-worth portfolio acquisitions.</p>
+                    <p style="margin-bottom: 2.5rem; color: var(--color-text-muted);">His exclusive clientele includes Fortune 500 CEOs, celebrated artists, and legacy families. Known for his encyclopedic knowledge of zoning laws, architectural history, and private financing, Vik ensures that every transaction is flawlessly executed. For Vik, luxury is not a price point—it's an uncompromising standard of service.</p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 2.5rem; border-left: 2px solid var(--color-gold-accent); padding-left: 1.5rem;">
+                        <div>
+                            <strong style="display: block; font-size: 1.25rem;">500+</strong>
+                            <span style="font-size: 0.875rem; color: var(--color-text-muted); text-transform: uppercase;">Properties Sold</span>
+                        </div>
+                        <div>
+                            <strong style="display: block; font-size: 1.25rem;">15+</strong>
+                            <span style="font-size: 0.875rem; color: var(--color-text-muted); text-transform: uppercase;">Years Experience</span>
+                        </div>
+                        <div>
+                            <strong style="display: block; font-size: 1.25rem;">$850M+</strong>
+                            <span style="font-size: 0.875rem; color: var(--color-text-muted); text-transform: uppercase;">Closed Volume</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-secondary">Consult With Vik</a>
+                </div>
+                <div style="flex: 1;">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80" alt="Vikramaditya Singh" style="width: 100%; border: 1px solid var(--color-border); padding: 1rem; background: #fff;" loading="lazy" decoding="async">
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. FAQ SECTION -->
+        <section id="faq" class="faq-section" style="background-color: var(--color-soft-beige);">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Navigating High-End Acquisitions</h2>
+                    <p class="section-subtitle">Answers to common inquiries regarding the acquisition process for ultra-luxury assets.</p>
+                </div>
+
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="faq1">
+                            How do you handle viewings for high-profile individuals requiring absolute privacy?
+                            <span class="accordion-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="accordion-content" id="faq1" hidden>
+                            <div class="accordion-body">Discretion is our hallmark. We arrange strictly private, after-hours viewings and ensure non-disclosure agreements (NDAs) are in place when previewing off-market estates. Your identity and intent remain completely confidential at all times.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="faq2">
+                            Do you assist with bespoke financing and wealth management structuring?
+                            <span class="accordion-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="accordion-content" id="faq2" hidden>
+                            <div class="accordion-body">Yes. We collaborate closely with tier-one private banks, wealth managers, and family offices to structure your purchase optimally, whether it involves cross-border asset transfers, portfolio collateralization, or tax-efficient trusts.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="faq3">
+                            What does the typical acquisition timeline look like for an ultra-luxury property?
+                            <span class="accordion-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="accordion-content" id="faq3" hidden>
+                            <div class="accordion-body">From the initial consultation to handing over the keys, timelines vary based on the complexity of the estate. While an outright purchase can close in 30–45 days, heritage assets or those requiring extensive legal due diligence may take 60–90 days. We project-manage every step to ensure a frictionless transition.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="faq4">
+                            How rigorous is your due diligence and documentation process?
+                            <span class="accordion-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="accordion-content" id="faq4" hidden>
+                            <div class="accordion-body">Exhaustive. Our in-house legal partners verify multi-generational title histories, zoning compliances, and structural integrity audits before a property is even presented to you. We eliminate the risks so you can focus entirely on the reward.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. CONTACT / PRIVATE VIEWING SECTION -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Your Next Chapter Starts Here.</h3>
+                        <p>Request a confidential consultation or arrange a private tour of our exclusive listings.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <strong style="width: 100px;">Direct:</strong>
+                                <span>+1 (310) 555-0198</span>
+                            </div>
+                            <div class="contact-detail-item">
+                                <strong style="width: 100px;">Private:</strong>
+                                <span>vik@luxerealty.com</span>
+                            </div>
+                            <div class="contact-detail-item">
+                                <strong style="width: 100px;">Office:</strong>
+                                <span>One World Trade Center, Level 45, New York</span>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 3rem; padding: 2rem; background: var(--color-charcoal); color: #fff;">
+                            <h4 style="color: var(--color-gold-accent); margin-bottom: 1rem;">Our Privacy Promise</h4>
+                            <p style="font-size: 0.875rem; opacity: 0.8; margin: 0;">Your privacy is our utmost priority. All inquiries are strictly confidential and handled directly by our principal partners. No spam, no unauthorized sharing.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <form id="contactForm" style="background: #fff;" novalidate>
+                            <div class="form-group">
+                                <label class="form-label">Distinguished Name</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Private Email Address</label>
+                                <input type="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Direct Contact Number</label>
+                                <input type="tel" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Area of Interest / Specific Property</label>
+                                <input type="text" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Preferred Time for Confidential Consultation</label>
+                                <input type="text" class="form-control">
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Schedule a Private Viewing</button>
+                            <div id="formErrorMessage" style="display: none; margin-top: 1rem; padding: 1rem; background-color: #fff0f0; color: #d32f2f; border-left: 4px solid #d32f2f; font-weight: 500;">
+                                Please complete all required fields before submitting.
+                            </div>
+                            <div id="formSuccessMessage" style="display: none; margin-top: 1rem; padding: 1rem; background-color: #f1f8f5; color: #1e4620; border-left: 4px solid #2e7d32; font-weight: 500;">
+                                Thank you. Your request for a private viewing has been securely received. Our concierge team will contact you shortly.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+
+    <!-- Floating WhatsApp CTA -->
+    <a href="https://wa.me/13105550198" class="floating-whatsapp" aria-label="Contact us on WhatsApp" target="_blank" rel="noopener noreferrer">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+    </a>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="logo" style="color: #fff; margin-bottom: 2rem;">LUXE REALTY</div>
+            <p style="opacity: 0.6; font-size: 0.875rem;">&copy; 2026 Luxe Realty. All rights reserved. Curating Extraordinary Living Spaces.</p>
+        </div>
+    </footer>
+
+    <script src="main.js?v=3"></script>
+</body>
+</html>
